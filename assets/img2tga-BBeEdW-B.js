@@ -1,0 +1,1 @@
+import{C as e,I as t,O as n,U as r,n as i}from"./main-BxNKYSYE.js";import{t as a}from"./TgaConvertView-BGFnQKU_.js";import{t as o}from"./pageBootstrap-BwchgqiS.js";o({__name:`TgaConvPage`,setup(o){return(o,s)=>(t(),e(i,null,{default:r(()=>[n(a)]),_:1}))}});

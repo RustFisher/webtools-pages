@@ -1,1 +1,0 @@
-import{C as e,H as t,I as n,O as r,n as i}from"./main-DNXPKfun.js";import{t as a}from"./ChannelTestView-DLn6hzT4.js";import{t as o}from"./pageBootstrap-DrvWcXbK.js";o({__name:`ChannelPage`,setup(o){return(o,s)=>(n(),e(i,null,{default:t(()=>[r(a)]),_:1}))}});

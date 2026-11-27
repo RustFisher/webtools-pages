@@ -1,0 +1,1 @@
+import{C as e,H as t,I as n,O as r,n as i}from"./main-DNXPKfun.js";import{t as a}from"./AwakeView-CfRZ4zHa.js";import{t as o}from"./pageBootstrap-DrvWcXbK.js";o({__name:`AwakePage`,setup(o){return(o,s)=>(n(),e(i,null,{default:t(()=>[r(a)]),_:1}))}});

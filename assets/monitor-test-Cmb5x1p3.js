@@ -1,1 +1,0 @@
-import{C as e,I as t,O as n,W as r,n as i}from"./main--srsmKQw.js";import{t as a}from"./MonitorTestView-CPpL_dPB.js";import{t as o}from"./pageBootstrap-DNIErgCM.js";o({__name:`MonitorTestPage`,setup(o){return(o,s)=>(t(),e(i,null,{default:r(()=>[n(a)]),_:1}))}});

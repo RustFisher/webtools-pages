@@ -1,0 +1,1 @@
+import{C as e,I as t,O as n,U as r,n as i}from"./main-gpiMwx1T.js";import{t as a}from"./ColorToolView-DEoGy1LU.js";import{t as o}from"./pageBootstrap-Bi4Dl6M5.js";o({__name:`ColorPage`,setup(o){return(o,s)=>(t(),e(i,null,{default:r(()=>[n(a)]),_:1}))}});

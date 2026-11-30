@@ -1,0 +1,1 @@
+import{C as e,I as t,O as n,U as r,n as i}from"./main-CzRFCEC2.js";import{t as a}from"./ChannelTestView-CZ8m-Pzg.js";import{t as o}from"./pageBootstrap-IEl6Y8K1.js";o({__name:`ChannelPage`,setup(o){return(o,s)=>(t(),e(i,null,{default:r(()=>[n(a)]),_:1}))}});

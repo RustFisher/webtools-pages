@@ -1,1 +1,0 @@
-import{C as e,I as t,O as n,U as r,n as i}from"./main-tkxA_X44.js";import{t as a}from"./TimestampView-DOP4ipIH.js";import{t as o}from"./pageBootstrap-DxHnx29Q.js";o({__name:`TimestampPage`,setup(o){return(o,s)=>(t(),e(i,null,{default:r(()=>[n(a)]),_:1}))}});

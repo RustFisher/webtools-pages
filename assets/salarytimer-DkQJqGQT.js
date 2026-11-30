@@ -1,1 +1,0 @@
-import{C as e,I as t,O as n,U as r,n as i}from"./main-wsZm40FD.js";import{t as a}from"./SalaryTimerView-D4z21Ncd.js";import{t as o}from"./pageBootstrap-C9cpT8kp.js";o({__name:`SalaryTimerPage`,setup(o){return(o,s)=>(t(),e(i,null,{default:r(()=>[n(a)]),_:1}))}});

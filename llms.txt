@@ -40,6 +40,10 @@
 - [Serial Log & CSV Plotter: Auto-detect X Axis and Curves | MiniTools](https://webtools.rustfisher.com/logplot/): Paste serial logs, CSV/TSV or JSON, auto-detect the X axis and numeric columns, and plot a live line chart. Export PNG or CSV; data never leaves your device.
 - [ESP BIN Firmware Inspector Online | MiniTools](https://webtools.rustfisher.com/espbin/): Inspect ESP32 and ESP8266 BIN firmware locally in your browser. View image headers, app metadata, partition tables, checksums, SHA-256 and HEX preview without uploading files.
 
+## About
+
+- [About MiniTools: Free Local-First Browser Tools](https://webtools.rustfisher.com/about/): About MiniTools, a free collection of browser-based developer, hardware and utility tools. All processing runs locally and no files are uploaded.
+
 ## Sitemap
 
 - [Sitemap](https://webtools.rustfisher.com/sitemap.xml)

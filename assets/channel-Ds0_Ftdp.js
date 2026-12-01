@@ -1,0 +1,1 @@
+import{t as e}from"./main-dqCg9RT5.js";import{N as t,T as n,V as r,b as i}from"./_plugin-vue_export-helper-BlajHdfY.js";import{t as a}from"./pageBootstrap-SFX7VqGQ.js";import{t as o}from"./ChannelTestView-5SGJZXV_.js";a({__name:`ChannelPage`,setup(a){return(a,s)=>(t(),i(e,null,{default:r(()=>[n(o)]),_:1}))}});

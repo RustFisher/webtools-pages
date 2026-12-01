@@ -35,24 +35,56 @@
 
       gtag('config', 'G-PZPQFF2QZ0');
     </script>
-    <script type="module" crossorigin src="../assets/base64-BqcgtTsy.js"></script>
-    <link rel="modulepreload" crossorigin href="../assets/_plugin-vue_export-helper-CXkoEq7u.js">
-    <link rel="modulepreload" crossorigin href="../assets/main-BX0wDaem.js">
-    <link rel="modulepreload" crossorigin href="../assets/pageBootstrap-BJP5-xic.js">
+    <script type="module" crossorigin src="../assets/base64-Dmgk3-4v.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/_plugin-vue_export-helper-x1H5xE4t.js">
+    <link rel="modulepreload" crossorigin href="../assets/main-BGI1XiTT.js">
+    <link rel="modulepreload" crossorigin href="../assets/pageBootstrap-C1hOrUG8.js">
     <link rel="modulepreload" crossorigin href="../assets/rolldown-runtime-B0Z9INg1.js">
     <link rel="modulepreload" crossorigin href="../assets/analytics-lNAAcqpJ.js">
-    <link rel="modulepreload" crossorigin href="../assets/AdSenseBanner-DokCU8n1.js">
-    <link rel="modulepreload" crossorigin href="../assets/ToolGuide-BpCvnt4F.js">
-    <link rel="modulepreload" crossorigin href="../assets/Base64View-D6bwOLfH.js">
+    <link rel="modulepreload" crossorigin href="../assets/AdSenseBanner-DAKUluPk.js">
+    <link rel="modulepreload" crossorigin href="../assets/ToolGuide-CJH2pceD.js">
+    <link rel="modulepreload" crossorigin href="../assets/Base64View-CI0tUhor.js">
     <link rel="stylesheet" crossorigin href="../assets/main-CO1XfcSB.css">
-    <link rel="stylesheet" crossorigin href="../assets/AdSenseBanner-Cv6G_TAV.css">
+    <link rel="stylesheet" crossorigin href="../assets/AdSenseBanner-DQly3cUp.css">
     <link rel="stylesheet" crossorigin href="../assets/ToolGuide-C1gF9se-.css">
     <link rel="stylesheet" crossorigin href="../assets/Base64View-yrE_eWjz.css">
-    <script type="text/javascript">(function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "yxziif07qc");</script>
+    <script type="text/javascript">(function(){
+        var ID="yxziif07qc";
+        var RATE=0.1;
+        var TIMEOUT=2500;
+        var KEY='webtools-clarity-sample:'+RATE;
+        function sampled(){
+          if(RATE>=1) return true;
+          if(RATE<=0) return false;
+          try{
+            var v=localStorage.getItem(KEY);
+            if(v==='1') return true;
+            if(v==='0') return false;
+            var hit=Math.random()<RATE;
+            localStorage.setItem(KEY,hit?'1':'0');
+            return hit;
+          }catch(e){ return Math.random()<RATE; }
+        }
+        function load(){
+          if(!sampled() || window.__clarityLoaded) return;
+          window.__clarityLoaded=true;
+          (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+          })(window,document,"clarity","script",ID);
+        }
+        function schedule(){
+          if(typeof requestIdleCallback==='function') requestIdleCallback(load,{timeout:TIMEOUT});
+          else setTimeout(load,TIMEOUT/2);
+          setTimeout(load,TIMEOUT);
+        }
+        if(document.readyState==='loading'){
+          document.addEventListener('DOMContentLoaded',schedule,{once:true});
+        }else{
+          schedule();
+        }
+      })();</script>
   </head>
   <body>
     <div id="app"><div class="page-shell" data-v-85d87614><header class="header" data-v-85d87614><a class="logo" href="../" data-v-85d87614><div class="logo-mark" data-v-85d87614></div><span data-v-85d87614>MiniTools</span></a><div class="actions" data-v-85d87614><button class="command-trigger" type="button" title="Search tools / 搜索工具 (Ctrl+K)" aria-label="Search tools / 搜索工具" data-v-85d87614><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><kbd>Ctrl K</kbd></button><button class="theme-switcher" type="button" title="Switch to light mode" aria-label="Switch to light mode" data-v-85d87614 data-v-8a827b0d><svg viewBox="0 0 24 24" aria-hidden="true" data-v-8a827b0d><circle cx="12" cy="12" r="4" data-v-8a827b0d></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" data-v-8a827b0d></path></svg></button><label class="language-switcher" data-v-85d87614 data-v-1568d5fa><span data-v-1568d5fa>Language</span><select value="en" aria-label="Language" data-v-1568d5fa><option value="en" lang="en" data-v-1568d5fa>English</option><option value="zh-CN" lang="zh-CN" data-v-1568d5fa>简体中文</option></select></label></div></header><main class="main" data-v-85d87614><!--[--><!--[--><section class="tool-hero" data-v-ad851559><div class="title-wrap" data-v-ad851559><div class="title-icon" data-v-ad851559>64</div><div data-v-ad851559><p class="eyebrow" data-v-ad851559>BASE64 TOOL</p><h1 data-v-ad851559>Base64 Encoder / Decoder</h1><p class="subtitle" data-v-ad851559>Encode and decode text with standard or URL-safe Base64, entirely in your browser.</p></div></div></section><section class="tool-card" data-v-ad851559><div class="toolbar" data-v-ad851559><div class="toolbar-left" data-v-ad851559><button class="primary" type="button" data-v-ad851559>Encode</button><button type="button" data-v-ad851559>Decode</button><button type="button" data-v-ad851559>URL-safe Encode</button><button type="button" data-v-ad851559>URL-safe Decode</button></div><div class="toolbar-right" data-v-ad851559><button type="button" data-v-ad851559>Sample</button><button type="button" data-v-ad851559>Swap</button><button type="button" data-v-ad851559>Copy Result</button><button class="ghost-danger" type="button" data-v-ad851559>Clear</button></div></div><div class="ready status" data-v-ad851559><span class="status-dot" data-v-ad851559></span> Enter text or Base64. All processing happens locally in your browser.</div><div class="editor-grid" data-v-ad851559><div class="panel" data-v-ad851559><div class="panel-head" data-v-ad851559><span data-v-ad851559>Input</span><small data-v-ad851559>2 lines · 79 characters</small></div><div class="editor-body" data-v-ad851559><div class="line-numbers" aria-hidden="true" data-v-ad851559><!--[--><span data-v-ad851559>1</span><span data-v-ad851559>2</span><!--]--></div><textarea wrap="off" spellcheck="false" placeholder="Enter text or Base64..." data-v-ad851559>Hello, MiniTools!

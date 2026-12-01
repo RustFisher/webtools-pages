@@ -36,24 +36,56 @@
 
       gtag('config', 'G-PZPQFF2QZ0');
     </script>
-    <script type="module" crossorigin src="../assets/url-CJIodkW7.js"></script>
-    <link rel="modulepreload" crossorigin href="../assets/_plugin-vue_export-helper-CXkoEq7u.js">
-    <link rel="modulepreload" crossorigin href="../assets/main-BX0wDaem.js">
-    <link rel="modulepreload" crossorigin href="../assets/pageBootstrap-BJP5-xic.js">
+    <script type="module" crossorigin src="../assets/url-DvV9J1_n.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/_plugin-vue_export-helper-x1H5xE4t.js">
+    <link rel="modulepreload" crossorigin href="../assets/main-BGI1XiTT.js">
+    <link rel="modulepreload" crossorigin href="../assets/pageBootstrap-C1hOrUG8.js">
     <link rel="modulepreload" crossorigin href="../assets/rolldown-runtime-B0Z9INg1.js">
     <link rel="modulepreload" crossorigin href="../assets/analytics-lNAAcqpJ.js">
-    <link rel="modulepreload" crossorigin href="../assets/AdSenseBanner-DokCU8n1.js">
-    <link rel="modulepreload" crossorigin href="../assets/ToolGuide-BpCvnt4F.js">
-    <link rel="modulepreload" crossorigin href="../assets/UrlView-6FnMhByD.js">
+    <link rel="modulepreload" crossorigin href="../assets/AdSenseBanner-DAKUluPk.js">
+    <link rel="modulepreload" crossorigin href="../assets/ToolGuide-CJH2pceD.js">
+    <link rel="modulepreload" crossorigin href="../assets/UrlView-D-Uv4PH-.js">
     <link rel="stylesheet" crossorigin href="../assets/main-CO1XfcSB.css">
-    <link rel="stylesheet" crossorigin href="../assets/AdSenseBanner-Cv6G_TAV.css">
+    <link rel="stylesheet" crossorigin href="../assets/AdSenseBanner-DQly3cUp.css">
     <link rel="stylesheet" crossorigin href="../assets/ToolGuide-C1gF9se-.css">
     <link rel="stylesheet" crossorigin href="../assets/UrlView-B__Nj4r_.css">
-    <script type="text/javascript">(function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "yxziif07qc");</script>
+    <script type="text/javascript">(function(){
+        var ID="yxziif07qc";
+        var RATE=0.1;
+        var TIMEOUT=2500;
+        var KEY='webtools-clarity-sample:'+RATE;
+        function sampled(){
+          if(RATE>=1) return true;
+          if(RATE<=0) return false;
+          try{
+            var v=localStorage.getItem(KEY);
+            if(v==='1') return true;
+            if(v==='0') return false;
+            var hit=Math.random()<RATE;
+            localStorage.setItem(KEY,hit?'1':'0');
+            return hit;
+          }catch(e){ return Math.random()<RATE; }
+        }
+        function load(){
+          if(!sampled() || window.__clarityLoaded) return;
+          window.__clarityLoaded=true;
+          (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+          })(window,document,"clarity","script",ID);
+        }
+        function schedule(){
+          if(typeof requestIdleCallback==='function') requestIdleCallback(load,{timeout:TIMEOUT});
+          else setTimeout(load,TIMEOUT/2);
+          setTimeout(load,TIMEOUT);
+        }
+        if(document.readyState==='loading'){
+          document.addEventListener('DOMContentLoaded',schedule,{once:true});
+        }else{
+          schedule();
+        }
+      })();</script>
   </head>
   <body>
     <div id="app"><div class="page-shell" data-v-85d87614><header class="header" data-v-85d87614><a class="logo" href="../" data-v-85d87614><div class="logo-mark" data-v-85d87614></div><span data-v-85d87614>MiniTools</span></a><div class="actions" data-v-85d87614><button class="command-trigger" type="button" title="Search tools / 搜索工具 (Ctrl+K)" aria-label="Search tools / 搜索工具" data-v-85d87614><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><kbd>Ctrl K</kbd></button><button class="theme-switcher" type="button" title="Switch to light mode" aria-label="Switch to light mode" data-v-85d87614 data-v-8a827b0d><svg viewBox="0 0 24 24" aria-hidden="true" data-v-8a827b0d><circle cx="12" cy="12" r="4" data-v-8a827b0d></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" data-v-8a827b0d></path></svg></button><label class="language-switcher" data-v-85d87614 data-v-1568d5fa><span data-v-1568d5fa>Language</span><select value="en" aria-label="Language" data-v-1568d5fa><option value="en" lang="en" data-v-1568d5fa>English</option><option value="zh-CN" lang="zh-CN" data-v-1568d5fa>简体中文</option></select></label></div></header><main class="main" data-v-85d87614><!--[--><!--[--><section class="tool-hero" data-v-ee921fde><div class="title-wrap" data-v-ee921fde><div class="title-icon" data-v-ee921fde>URL</div><div data-v-ee921fde><p class="eyebrow" data-v-ee921fde>URL TOOL</p><h1 data-v-ee921fde>URL Encoder / Decoder &amp; Query Parser</h1><p class="subtitle" data-v-ee921fde>Encode with encodeURIComponent or encodeURI, edit query parameters in a table, and rebuild the URL locally in your browser.</p></div></div></section><section class="tool-card" data-v-ee921fde><div class="tabs" role="tablist" data-v-ee921fde><button type="button" role="tab" class="active tab" aria-selected="true" data-v-ee921fde>Encode / Decode</button><button type="button" role="tab" class="tab" aria-selected="false" data-v-ee921fde>Query Parameters</button></div><!--[--><div class="options" data-v-ee921fde><label class="field" data-v-ee921fde><span data-v-ee921fde>Encoding mode</span><select data-v-ee921fde><option value="component" data-v-ee921fde selected>Component (encodeURIComponent)</option><option value="uri" data-v-ee921fde>Full URL (encodeURI)</option></select></label><label class="check" title="When encoding, + is used for spaces only in component mode. When decoding, + is always treated as a space when this option is on." data-v-ee921fde><input type="checkbox" data-v-ee921fde> Convert spaces and +</label><label class="check" data-v-ee921fde><input type="checkbox" data-v-ee921fde> Strict RFC 3986</label><label class="check" title="Keep existing %XX escapes to avoid double encoding." data-v-ee921fde><input type="checkbox" data-v-ee921fde> Skip existing %XX when encoding</label></div><!----><div class="toolbar" data-v-ee921fde><div class="toolbar-left" data-v-ee921fde><button class="primary" type="button" data-v-ee921fde>Encode</button><button type="button" data-v-ee921fde>Decode</button><button type="button" data-v-ee921fde>Swap</button></div><div class="toolbar-right" data-v-ee921fde><button type="button" data-v-ee921fde>Copy Result</button><button type="button" data-v-ee921fde>Sample</button><button class="ghost-danger" type="button" data-v-ee921fde>Clear</button></div></div><div class="ready status" data-v-ee921fde><span class="status-dot" data-v-ee921fde></span> Sample loaded. Edit it or paste new content.</div><div class="editor-grid" data-v-ee921fde><div class="panel" data-v-ee921fde><div class="panel-head" data-v-ee921fde><span data-v-ee921fde>Input</span><small data-v-ee921fde>1 lines · 19 characters</small></div><div class="editor-body" data-v-ee921fde><textarea wrap="off" spellcheck="false" placeholder="Enter text or a URL..." aria-label="Input" data-v-ee921fde>你好 世界 &amp; 100% 🚀 a+b</textarea></div></div><div class="panel" data-v-ee921fde><div class="panel-head" data-v-ee921fde><span data-v-ee921fde>Output</span><small data-v-ee921fde>1 lines · 77 characters</small></div><div class="editor-body" data-v-ee921fde><pre class="output" data-v-ee921fde>%E4%BD%A0%E5%A5%BD%20%E4%B8%96%E7%95%8C%20%26%20100%25%20%F0%9F%9A%80%20a%2Bb</pre></div></div></div><!--]--></section><section class="feature-strip" data-v-ee921fde><div data-v-ee921fde><b data-v-ee921fde>Local Processing</b><span data-v-ee921fde>Your input is never uploaded</span></div><div data-v-ee921fde><b data-v-ee921fde>Standard URL encoding</b><span data-v-ee921fde>Supports encodeURIComponent, encodeURI and strict RFC 3986.</span></div><div data-v-ee921fde><b data-v-ee921fde>Editable parameter table</b><span data-v-ee921fde>Preserves order and duplicate keys, and rebuilds the URL as you edit.</span></div></section><div class="adsense-container" data-v-ee921fde style="" data-v-a0e11c77><!-- webtools横向自适应广告单元 --><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-7286632197002340" data-ad-slot="3441481088" data-ad-format="horizontal" data-full-width-responsive="true" data-v-a0e11c77></ins></div><article class="tool-guide" lang="en" aria-label="Encode, Decode and Edit URLs in Your Browser" data-v-ee921fde data-v-5d38c749><h2 data-v-5d38c749>Encode, Decode and Edit URLs in Your Browser</h2><p data-v-5d38c749>Percent-encode or decode URL text, parse a full URL or query string into an editable table, and rebuild the URL after editing. All parsing and encoding run locally in your browser.</p><!--[--><section data-v-5d38c749><h3 data-v-5d38c749>How to Encode and Decode URL Text</h3><!--[--><!--]--><ol data-v-5d38c749><!--[--><li data-v-5d38c749>Paste text or a URL into the input panel.</li><li data-v-5d38c749>Choose Component (encodeURIComponent) for a single parameter value, or Full URL (encodeURI) for a complete URL.</li><li data-v-5d38c749>Select Encode or Decode. Enable spaces as + when working with form-style query strings.</li><li data-v-5d38c749>Copy the result, or use Swap to check a round trip.</li><!--]--></ol><!----></section><section data-v-5d38c749><h3 data-v-5d38c749>Edit Query Parameters in a Table</h3><!--[--><!--]--><ol data-v-5d38c749><!--[--><li data-v-5d38c749>Open the Query Parameters tab and paste a full URL, a path with a query string, or a bare query string.</li><li data-v-5d38c749>Review each decoded parameter. Disable a row to leave it out of the rebuilt URL, or delete it entirely.</li><li data-v-5d38c749>Edit names and values, add new rows, and reorder rows when sorting is off.</li><li data-v-5d38c749>Copy the full URL or only the query string. The original fragment is preserved.</li><!--]--></ol><!----></section><section data-v-5d38c749><h3 data-v-5d38c749>encodeURIComponent and encodeURI</h3><!--[--><p data-v-5d38c749>encodeURIComponent escapes the characters that separate URL components, including / ? : @ &amp; = + and #. Use it for one parameter name or value.</p><p data-v-5d38c749>encodeURI leaves reserved URL characters intact and escapes spaces and non-ASCII text. Use it only when the input is already a complete URL.</p><p data-v-5d38c749>The strict RFC 3986 option also escapes ! &#39; ( ) * so the output contains only unreserved characters.</p><!--]--><!----><pre data-v-5d38c749><code data-v-5d38c749>Component:

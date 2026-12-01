@@ -1,1 +1,0 @@
-import{t as e}from"./main-gZsDK67W.js";import{N as t,T as n,V as r,b as i}from"./_plugin-vue_export-helper--0TxcOO3.js";import{t as a}from"./pageBootstrap-Du4KDOlQ.js";import{t as o}from"./MonitorTestView-DE88Y23V.js";a({__name:`MonitorTestPage`,setup(a){return(a,s)=>(t(),i(e,null,{default:r(()=>[n(o)]),_:1}))}});

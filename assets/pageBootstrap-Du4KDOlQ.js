@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./commandPaletteBoot-BUoBqDXe.js","./_plugin-vue_export-helper--0TxcOO3.js","./tools-BU8XF1Ui.js","./commandPaletteBoot-BTwAwrzE.css"])))=>i.map(i=>d[i]);
-import{n as e}from"./main-gZsDK67W.js";import{s as t}from"./_plugin-vue_export-helper--0TxcOO3.js";function n(n){t(n).mount(`#app`),e(async()=>{let{installCommandPalette:e}=await import(`./commandPaletteBoot-BUoBqDXe.js`);return{installCommandPalette:e}},__vite__mapDeps([0,1,2,3]),import.meta.url).then(({installCommandPalette:e})=>e()).catch(()=>{})}export{n as t};

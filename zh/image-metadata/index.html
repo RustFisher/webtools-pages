@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <script type="text/javascript">(function(){
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+    if (!window.__webtoolsConsentDefault) {
+      window.gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied',
+        functionality_storage: 'granted',
+        security_storage: 'granted',
+        wait_for_update: 500
+      });
+      window.__webtoolsConsentDefault = true;
+    }
+  })();</script>
+
+    <meta name="description" content="在浏览器本地查看 EXIF、GPS 和图片元数据，批量移除 JPG、PNG、WebP 图片中的位置与隐私信息并下载 ZIP。文件不会上传。">
+    <link rel="canonical" href="https://webtools.rustfisher.com/zh/image-metadata/">
+    <link rel="alternate" hreflang="en" href="https://webtools.rustfisher.com/image-metadata/">
+    <link rel="alternate" hreflang="x-default" href="https://webtools.rustfisher.com/image-metadata/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="MiniTools">
+    <meta property="og:title" content="图片元数据与 EXIF 清理：查看并移除 GPS | 极简工具">
+    <meta property="og:description" content="在浏览器本地查看 EXIF、GPS 和图片元数据，批量移除 JPG、PNG、WebP 图片中的位置与隐私信息并下载 ZIP。文件不会上传。">
+    <meta property="og:url" content="https://webtools.rustfisher.com/zh/image-metadata/">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:image" content="https://webtools.rustfisher.com/og/image-metadata-zh.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="图片元数据与 EXIF 清理：查看并移除 GPS | 极简工具">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="图片元数据与 EXIF 清理：查看并移除 GPS | 极简工具">
+    <meta name="twitter:description" content="在浏览器本地查看 EXIF、GPS 和图片元数据，批量移除 JPG、PNG、WebP 图片中的位置与隐私信息并下载 ZIP。文件不会上传。">
+    <meta name="twitter:image" content="https://webtools.rustfisher.com/og/image-metadata-zh.png">
+    <link rel="alternate" hreflang="zh-CN" href="https://webtools.rustfisher.com/zh/image-metadata/">
+    <meta name="keywords" content="image metadata, EXIF viewer, remove EXIF, remove GPS, metadata cleaner, image privacy, 图片元数据, EXIF 查看, 去除 GPS, 元数据清理, 图片隐私">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@context":"https://schema.org","@type":"WebApplication","name":"图片元数据与 EXIF 清理：查看并移除 GPS | 极简工具","description":"在浏览器本地查看 EXIF、GPS 和图片元数据，批量移除 JPG、PNG、WebP 图片中的位置与隐私信息并下载 ZIP。文件不会上传。","url":"https://webtools.rustfisher.com/zh/image-metadata/","applicationCategory":"DeveloperApplication","operatingSystem":"Any","browserRequirements":"Requires a modern browser with JavaScript enabled.","inLanguage":["zh-CN"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"图片会上传吗？","acceptedAnswer":{"@type":"Answer","text":"不会。元数据解析、清理和 ZIP 打包都在浏览器本地完成，文件不会发送到服务器。"}},{"@type":"Question","name":"清理会降低画质吗？","acceptedAnswer":{"@type":"Answer","text":"工具只移除元数据容器块，不重新压缩图片像素，因此不会因为清理而再次损失画质。"}},{"@type":"Question","name":"支持哪些格式？","acceptedAnswer":{"@type":"Answer","text":"支持 JPEG、PNG 和 WebP；单张最大 50MB，一次最多 20 张。"}}]}]}</script>
+
+    <script>
+      (() => {
+        let theme = 'dark';
+        try { theme = localStorage.getItem('webtools-theme') === 'light' ? 'light' : 'dark'; } catch {}
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#1767ff" />
+    <title>图片元数据与 EXIF 清理：查看并移除 GPS | 极简工具</title>
+    <script type="module" crossorigin src="../../assets/_plugin-vue_export-helper-DA9JVriy.js"></script>
+    <script type="module" crossorigin src="../../assets/consent-DBrGxx7W.js"></script>
+    <script type="module" crossorigin src="../../assets/main-BSUm1ObZ.js"></script>
+    <script type="module" crossorigin src="../../assets/pageBootstrap-B2uguzlK.js"></script>
+    <script type="module" crossorigin src="../../assets/rolldown-runtime-C0FnF6B9.js"></script>
+    <script type="module" crossorigin src="../../assets/AdSenseBanner-B-hMm9mt.js"></script>
+    <script type="module" crossorigin src="../../assets/ToolGuide-Dqe6xz9-.js"></script>
+    <script type="module" crossorigin src="../../assets/jsonWorkbench-D0Sa9fD0.js"></script>
+    <script type="module" crossorigin src="../../assets/zip-D0vq7dKe.js"></script>
+    <script type="module" crossorigin src="../../assets/ImageMetadataView-5Ywidu7n.js"></script>
+    <script type="module" crossorigin src="../../assets/main-lV36lta4.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/main-CtYdZ2Fe.css">
+    <link rel="stylesheet" crossorigin href="../../assets/AdSenseBanner-pTLKSxn-.css">
+    <link rel="stylesheet" crossorigin href="../../assets/ToolGuide-4_hGWCzH.css">
+    <link rel="stylesheet" crossorigin href="../../assets/ImageMetadataView-Mloyj9_l.css">
+  </head>
+  <body>
+    <div id="app"><div class="page-shell" data-v-85d87614><header class="header" data-v-85d87614><a class="logo" href="../" data-v-85d87614><div class="logo-mark" data-v-85d87614></div><span data-v-85d87614>极简工具 · MiniTools</span></a><div class="actions" data-v-85d87614><button class="command-trigger" type="button" title="Search tools / 搜索工具 (Ctrl+K)" aria-label="Search tools / 搜索工具" data-v-85d87614><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><kbd>Ctrl K</kbd></button><div class="share" data-v-85d87614 data-v-145d8ee8><button type="button" class="share-trigger" aria-label="分享" aria-haspopup="menu" aria-expanded="false" data-v-145d8ee8><span aria-hidden="true" data-v-145d8ee8>↗</span><span class="share-label" data-v-145d8ee8>分享</span></button><!----></div><button class="theme-switcher" type="button" title="切换到亮色模式" aria-label="切换到亮色模式" data-v-85d87614 data-v-8a827b0d><svg viewBox="0 0 24 24" aria-hidden="true" data-v-8a827b0d><circle cx="12" cy="12" r="4" data-v-8a827b0d></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" data-v-8a827b0d></path></svg></button><label class="language-switcher" data-v-85d87614 data-v-1568d5fa><span data-v-1568d5fa>语言</span><select value="zh-CN" aria-label="语言" data-v-1568d5fa><option value="en" lang="en" data-v-1568d5fa>English</option><option value="zh-CN" lang="zh-CN" data-v-1568d5fa>简体中文</option></select></label></div></header><main class="main" data-v-85d87614><!--[--><div class="metadata-view" data-v-3ea12ea8><section class="tool-hero" data-v-3ea12ea8><div class="title-wrap" data-v-3ea12ea8><div class="title-icon" aria-hidden="true" data-v-3ea12ea8>EXIF</div><div data-v-3ea12ea8><p class="eyebrow" data-v-3ea12ea8>IMAGE PRIVACY</p><h1 data-v-3ea12ea8>图片元数据与隐私清理</h1><p class="subtitle" data-v-3ea12ea8>查看 EXIF、GPS 和图片元数据，批量移除位置与隐私信息。文件不会上传。</p></div></div></section><section class="upload-card" data-v-3ea12ea8><input class="file-input" type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" multiple data-v-3ea12ea8><div class="dropzone" data-v-3ea12ea8><div class="drop-icon" aria-hidden="true" data-v-3ea12ea8>＋</div><div data-v-3ea12ea8><b data-v-3ea12ea8>选择图片或拖进来</b><p data-v-3ea12ea8>支持 JPG、PNG、WebP；单张最大 50MB，批次最多 120MB，最多 20 张。</p></div><button type="button" class="primary" data-v-3ea12ea8>选择图片</button></div><p class="privacy-note" data-v-3ea12ea8>文件不会上传，所有解析和清理都在浏览器本地完成。</p><!----></section><section class="empty-state" data-v-3ea12ea8><h2 data-v-3ea12ea8>还没有选择图片</h2><p data-v-3ea12ea8>选择或拖入图片后，可以查看 EXIF/GPS 并按需清理。</p></section><section class="info-grid" data-v-3ea12ea8><article class="info-card" data-v-3ea12ea8><h2 data-v-3ea12ea8>怎么用</h2><ol data-v-3ea12ea8><li data-v-3ea12ea8>选择图片，页面会在本地解析元数据。</li><li data-v-3ea12ea8>在右侧查看 EXIF、GPS 和相机信息。</li><li data-v-3ea12ea8>点击「清理并下载」移除元数据，或批量下载 ZIP。</li></ol></article><article class="info-card" data-v-3ea12ea8><h2 data-v-3ea12ea8>清理说明</h2><p data-v-3ea12ea8>清理会移除 EXIF、GPS、XMP、IPTC、注释和文本元数据，不重新压缩图片像素。</p><p data-v-3ea12ea8>文件不会上传；清理后的图片只包含必要的图像数据。</p></article></section><!----><article class="tool-guide" lang="zh-CN" aria-label="图片元数据查看与 EXIF/GPS 清理" data-v-3ea12ea8 data-v-5d38c749><h2 data-v-5d38c749>图片元数据查看与 EXIF/GPS 清理</h2><p data-v-5d38c749>在浏览器本地查看 EXIF、GPS、相机参数和其他图片元数据，分享前移除位置与隐私信息。支持 JPEG、PNG、WebP，文件不会上传。</p><!--[--><section data-v-5d38c749><h3 data-v-5d38c749>查看元数据</h3><!--[--><!--]--><ol data-v-5d38c749><!--[--><li data-v-5d38c749>选择一张或多张 JPEG、PNG、WebP 图片，或拖入上传区域。</li><li data-v-5d38c749>在文件列表中选择图片，查看 EXIF、GPS、相机、拍摄和文本元数据。</li><li data-v-5d38c749>如果包含位置信息，会显示 GPS 标识和提醒。</li><!--]--></ol><!----></section><section data-v-5d38c749><h3 data-v-5d38c749>清理并下载</h3><!--[--><!--]--><ol data-v-5d38c749><!--[--><li data-v-5d38c749>选择文件后点击「清理并下载」，移除元数据但保留图像数据。</li><li data-v-5d38c749>使用「全部清理并下载 ZIP」可以一次处理整个批次。</li><li data-v-5d38c749>清理会移除 EXIF、GPS、XMP、IPTC、注释和文本块，不重新压缩图片像素。</li><!--]--></ol><!----></section><!--]--><section data-v-5d38c749><h3 data-v-5d38c749>常见问题</h3><!--[--><div class="guide-answer" data-v-5d38c749><h4 data-v-5d38c749>图片会上传吗？</h4><p data-v-5d38c749>不会。元数据解析、清理和 ZIP 打包都在浏览器本地完成，文件不会发送到服务器。</p></div><div class="guide-answer" data-v-5d38c749><h4 data-v-5d38c749>清理会降低画质吗？</h4><p data-v-5d38c749>工具只移除元数据容器块，不重新压缩图片像素，因此不会因为清理而再次损失画质。</p></div><div class="guide-answer" data-v-5d38c749><h4 data-v-5d38c749>支持哪些格式？</h4><p data-v-5d38c749>支持 JPEG、PNG 和 WebP；单张最大 50MB，一次最多 20 张。</p></div><!--]--></section><nav aria-label="相关工具" data-v-5d38c749><h3 data-v-5d38c749>相关工具</h3><ul data-v-5d38c749><!--[--><li data-v-5d38c749><a href="/zh/imgconv/" data-v-5d38c749>图片格式转换</a></li><li data-v-5d38c749><a href="/zh/favicon-generator/" data-v-5d38c749>Favicon 生成器</a></li><li data-v-5d38c749><a href="/zh/color/" data-v-5d38c749>颜色与对比度</a></li><!--]--></ul></nav><!----></article></div><!--]--></main><footer class="footer" data-v-85d87614><span data-v-85d87614>© RustFisher 极简工具 · MiniTools. 保留所有权利。</span><nav class="footer-links" aria-label="站点信息" data-v-85d87614><a href="/zh/about/" data-v-85d87614>关于</a><a href="/zh/privacy/" data-v-85d87614>隐私政策</a><a href="/zh/terms/" data-v-85d87614>服务条款</a><a href="/zh/cookies/" data-v-85d87614>Cookie 政策</a><button type="button" class="footer-link-button" data-v-85d87614>Cookie 设置</button></nav></footer><!----></div></div>
+  </body>
+</html>

@@ -46,6 +46,12 @@
 
 - [About MiniTools: Free Local-First Browser Tools](https://webtools.rustfisher.com/about/): About MiniTools, a free collection of browser-based developer, hardware and utility tools. All processing runs locally and no files are uploaded.
 
+## Legal
+
+- [Privacy Policy | MiniTools](https://webtools.rustfisher.com/privacy/): How MiniTools handles data, local storage, Google Analytics, Google AdSense, cookies and your privacy choices.
+- [Terms of Service | MiniTools](https://webtools.rustfisher.com/terms/): Terms of service for using MiniTools, including local processing, acceptable use, third-party services and liability.
+- [Cookie Policy | MiniTools](https://webtools.rustfisher.com/cookies/): Cookies and local storage used by MiniTools, their purposes, retention and how to manage analytics and advertising choices.
+
 ## Sitemap
 
 - [Sitemap](https://webtools.rustfisher.com/sitemap.xml)

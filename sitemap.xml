@@ -2,6 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://webtools.rustfisher.com/</loc></url>
   <url><loc>https://webtools.rustfisher.com/about/</loc></url>
+  <url><loc>https://webtools.rustfisher.com/privacy/</loc></url>
+  <url><loc>https://webtools.rustfisher.com/terms/</loc></url>
+  <url><loc>https://webtools.rustfisher.com/cookies/</loc></url>
   <url><loc>https://webtools.rustfisher.com/json/</loc></url>
   <url><loc>https://webtools.rustfisher.com/jsondiff/</loc></url>
   <url><loc>https://webtools.rustfisher.com/jsonschema/</loc></url>

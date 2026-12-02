@@ -1,6 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <script type="text/javascript">(function(){
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+    if (!window.__webtoolsConsentDefault) {
+      window.gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied',
+        functionality_storage: 'granted',
+        security_storage: 'granted',
+        wait_for_update: 500
+      });
+      window.__webtoolsConsentDefault = true;
+    }
+  })();</script>
+
     <meta name="description" content="Paste serial logs, CSV/TSV or JSON, auto-detect the X axis and numeric columns, and plot a live line chart. Export PNG or CSV; data never leaves your device.">
     <link rel="canonical" href="https://webtools.rustfisher.com/logplot/">
     <meta property="og:type" content="website">
@@ -27,65 +44,17 @@
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
     <meta name="theme-color" content="#1767ff" />
     <title>Serial Log &amp; CSV Plotter: Auto-detect X Axis and Curves | MiniTools</title>
-    <!-- <script defer src="https://cloud.umami.is/script.js" data-website-id="c0171030-787e-4938-b2d7-06bdb9f304b8"></script> -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PZPQFF2QZ0"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-PZPQFF2QZ0');
-    </script>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7286632197002340"
-      crossorigin="anonymous"></script>
-    <script type="module" crossorigin src="../assets/logplot-7MdqMEYq.js"></script>
-    <link rel="modulepreload" crossorigin href="../assets/_plugin-vue_export-helper-BJNRts9x.js">
-    <link rel="modulepreload" crossorigin href="../assets/main-BAehkHqK.js">
-    <link rel="modulepreload" crossorigin href="../assets/analytics-lNAAcqpJ.js">
-    <link rel="modulepreload" crossorigin href="../assets/AdSenseBanner-C3K3wF8X.js">
-    <link rel="modulepreload" crossorigin href="../assets/pageBootstrap-BF1SnlZS.js">
-    <link rel="modulepreload" crossorigin href="../assets/ToolGuide-WvbsVGF4.js">
-    <link rel="stylesheet" crossorigin href="../assets/main-CO1XfcSB.css">
-    <link rel="stylesheet" crossorigin href="../assets/AdSenseBanner-DQly3cUp.css">
+    <script type="module" crossorigin src="../assets/logplot-C95Fx62u.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/_plugin-vue_export-helper-BDUSMQtQ.js">
+    <link rel="modulepreload" crossorigin href="../assets/consent-Zof_ZHeb.js">
+    <link rel="modulepreload" crossorigin href="../assets/main-DjJPvXgz.js">
+    <link rel="modulepreload" crossorigin href="../assets/AdSenseBanner-D5w8p1Kx.js">
+    <link rel="modulepreload" crossorigin href="../assets/pageBootstrap-YpQM5hQq.js">
+    <link rel="modulepreload" crossorigin href="../assets/ToolGuide-dI9Jj1ts.js">
+    <link rel="stylesheet" crossorigin href="../assets/main-4Lf4Ia2T.css">
+    <link rel="stylesheet" crossorigin href="../assets/AdSenseBanner-pTLKSxn-.css">
     <link rel="stylesheet" crossorigin href="../assets/ToolGuide-C1gF9se-.css">
     <link rel="stylesheet" crossorigin href="../assets/logplot-B3wRDzvw.css">
-    <script type="text/javascript">(function(){
-        var ID="yxziif07qc";
-        var RATE=0.1;
-        var TIMEOUT=2500;
-        var KEY='webtools-clarity-sample:'+RATE;
-        function sampled(){
-          if(RATE>=1) return true;
-          if(RATE<=0) return false;
-          try{
-            var v=localStorage.getItem(KEY);
-            if(v==='1') return true;
-            if(v==='0') return false;
-            var hit=Math.random()<RATE;
-            localStorage.setItem(KEY,hit?'1':'0');
-            return hit;
-          }catch(e){ return Math.random()<RATE; }
-        }
-        function load(){
-          if(!sampled() || window.__clarityLoaded) return;
-          window.__clarityLoaded=true;
-          (function(c,l,a,r,i,t,y){
-            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-          })(window,document,"clarity","script",ID);
-        }
-        function schedule(){
-          if(typeof requestIdleCallback==='function') requestIdleCallback(load,{timeout:TIMEOUT});
-          else setTimeout(load,TIMEOUT/2);
-          setTimeout(load,TIMEOUT);
-        }
-        if(document.readyState==='loading'){
-          document.addEventListener('DOMContentLoaded',schedule,{once:true});
-        }else{
-          schedule();
-        }
-      })();</script>
   </head>
   <body>
     <div id="app"><div class="page-shell" data-v-85d87614><header class="header" data-v-85d87614><a class="logo" href="../" data-v-85d87614><div class="logo-mark" data-v-85d87614></div><span data-v-85d87614>MiniTools</span></a><div class="actions" data-v-85d87614><button class="command-trigger" type="button" title="Search tools / 搜索工具 (Ctrl+K)" aria-label="Search tools / 搜索工具" data-v-85d87614><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><kbd>Ctrl K</kbd></button><button class="theme-switcher" type="button" title="Switch to light mode" aria-label="Switch to light mode" data-v-85d87614 data-v-8a827b0d><svg viewBox="0 0 24 24" aria-hidden="true" data-v-8a827b0d><circle cx="12" cy="12" r="4" data-v-8a827b0d></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" data-v-8a827b0d></path></svg></button><label class="language-switcher" data-v-85d87614 data-v-1568d5fa><span data-v-1568d5fa>Language</span><select value="en" aria-label="Language" data-v-1568d5fa><option value="en" lang="en" data-v-1568d5fa>English</option><option value="zh-CN" lang="zh-CN" data-v-1568d5fa>简体中文</option></select></label></div></header><main class="main" data-v-85d87614><!--[--><!--[--><section class="tool-hero" data-v-d104890f><div class="title-wrap" data-v-d104890f><div class="title-icon" data-v-d104890f>📈</div><div data-v-d104890f><p class="eyebrow" data-v-d104890f>LOG PLOTTER</p><h1 data-v-d104890f>Serial Log Plotter</h1><p class="subtitle" data-v-d104890f>Paste serial logs, CSV, TSV or JSON and the page detects the X axis and data columns, then plots a live line chart. Everything runs locally in your browser.</p></div></div></section><section class="tool-card" data-v-d104890f><div class="toolbar" data-v-d104890f><div class="toolbar-left" data-v-d104890f><button class="primary" type="button" data-v-d104890f>Load sample</button><button type="button" data-v-d104890f>CSV sample</button><button type="button" data-v-d104890f>JSON sample</button><button class="ghost-danger" type="button" data-v-d104890f>Clear</button></div><div class="toolbar-right" data-v-d104890f><button type="button" disabled data-v-d104890f>Export PNG</button><button type="button" disabled data-v-d104890f>Export CSV</button></div></div><div class="status" data-v-d104890f><span class="status-dot" data-v-d104890f></span><span data-v-d104890f>Paste logs, CSV, TSV or JSON and the X axis and data columns will be detected automatically.</span><!----></div><!----><div class="panel input-panel" data-v-d104890f><div class="panel-head" data-v-d104890f><span data-v-d104890f>Log input</span><small data-v-d104890f>0 lines · 0 characters</small></div><textarea wrap="off" spellcheck="false" placeholder="Paste serial logs, CSV, TSV or JSON here, e.g.:
@@ -95,6 +64,6 @@ system voltage: 3075 mV" data-v-d104890f></textarea></div><div class="panel char
 2026-08-28T11:17:59Z,25.1,48
 2026-08-28T11:18:00Z,25.4,47</code></pre></section><section data-v-5d38c749><h3 data-v-5d38c749>Automatic Detection Rules</h3><!--[--><p data-v-5d38c749>A column is treated as time when most values parse as a date-time, time-of-day or epoch timestamp in seconds, milliseconds or nanoseconds.</p><p data-v-5d38c749>If no time column exists, the first increasing numeric column such as a clock or step counter is used, otherwise the row index becomes the X axis.</p><p data-v-5d38c749>Numeric columns with changing values are plotted by default. Constant columns and monotonic counters are left unchecked but can be enabled.</p><!--]--><!----><pre data-v-5d38c749><code data-v-5d38c749>sys clock:19481 status:2
 current time: 2026/08/28 11:17:59
-sample voltage: 3126 mV</code></pre></section><section data-v-5d38c749><h3 data-v-5d38c749>Units and Limits</h3><!--[--><p data-v-5d38c749>Units are read from headers such as temperature(C) or from values such as 3126 mV. They are labels only; values are not converted between units.</p><p data-v-5d38c749>All curves share one Y axis. Log times without a time zone are treated as UTC. A time-of-day axis cannot detect midnight rollover, so backwards points are skipped and reported.</p><!--]--><!----><!----></section><section data-v-5d38c749><h3 data-v-5d38c749>Privacy</h3><!--[--><p data-v-5d38c749>The paste is never uploaded; it is kept in local storage so a refresh does not lose it. The website may still load analytics scripts.</p><!--]--><!----><!----></section><!--]--><section data-v-5d38c749><h3 data-v-5d38c749>Frequently Asked Questions</h3><!--[--><div class="guide-answer" data-v-5d38c749><h4 data-v-5d38c749>Why is my chart empty?</h4><p data-v-5d38c749>No numeric columns were detected, or the X axis has no valid values. Check that the data has at least one numeric column and a recognizable time or counter column.</p></div><div class="guide-answer" data-v-5d38c749><h4 data-v-5d38c749>Can I plot other fields such as current?</h4><p data-v-5d38c749>Yes. Any numeric column can be toggled as a curve, and a time-like or increasing column can be selected as the X axis.</p></div><div class="guide-answer" data-v-5d38c749><h4 data-v-5d38c749>Can it read the serial port directly?</h4><p data-v-5d38c749>Not yet. Copy the output from a terminal such as the Web Serial Terminal and paste it here.</p></div><!--]--></section><nav aria-label="Related tools" data-v-5d38c749><h3 data-v-5d38c749>Related Tools</h3><ul data-v-5d38c749><!--[--><li data-v-5d38c749><a href="/serial/" data-v-5d38c749>Web Serial Terminal</a></li><li data-v-5d38c749><a href="/espflash/" data-v-5d38c749>ESP Firmware Flasher</a></li><!--]--></ul></nav><!----></article><!--]--><div class="adsense-container" style="" data-v-a0e11c77><!-- webtools横向自适应广告单元 --><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-7286632197002340" data-ad-slot="3441481088" data-ad-format="horizontal" data-full-width-responsive="true" data-v-a0e11c77></ins></div><!--]--></main><footer class="footer" data-v-85d87614><span data-v-85d87614>© RustFisher MiniTools. All rights reserved.</span><nav class="footer-links" aria-label="Site information" data-v-85d87614><a href="/about/" data-v-85d87614>About</a></nav></footer></div></div>
+sample voltage: 3126 mV</code></pre></section><section data-v-5d38c749><h3 data-v-5d38c749>Units and Limits</h3><!--[--><p data-v-5d38c749>Units are read from headers such as temperature(C) or from values such as 3126 mV. They are labels only; values are not converted between units.</p><p data-v-5d38c749>All curves share one Y axis. Log times without a time zone are treated as UTC. A time-of-day axis cannot detect midnight rollover, so backwards points are skipped and reported.</p><!--]--><!----><!----></section><section data-v-5d38c749><h3 data-v-5d38c749>Privacy</h3><!--[--><p data-v-5d38c749>The paste is never uploaded; it is kept in local storage so a refresh does not lose it. The website may still load analytics scripts.</p><!--]--><!----><!----></section><!--]--><section data-v-5d38c749><h3 data-v-5d38c749>Frequently Asked Questions</h3><!--[--><div class="guide-answer" data-v-5d38c749><h4 data-v-5d38c749>Why is my chart empty?</h4><p data-v-5d38c749>No numeric columns were detected, or the X axis has no valid values. Check that the data has at least one numeric column and a recognizable time or counter column.</p></div><div class="guide-answer" data-v-5d38c749><h4 data-v-5d38c749>Can I plot other fields such as current?</h4><p data-v-5d38c749>Yes. Any numeric column can be toggled as a curve, and a time-like or increasing column can be selected as the X axis.</p></div><div class="guide-answer" data-v-5d38c749><h4 data-v-5d38c749>Can it read the serial port directly?</h4><p data-v-5d38c749>Not yet. Copy the output from a terminal such as the Web Serial Terminal and paste it here.</p></div><!--]--></section><nav aria-label="Related tools" data-v-5d38c749><h3 data-v-5d38c749>Related Tools</h3><ul data-v-5d38c749><!--[--><li data-v-5d38c749><a href="/serial/" data-v-5d38c749>Web Serial Terminal</a></li><li data-v-5d38c749><a href="/espflash/" data-v-5d38c749>ESP Firmware Flasher</a></li><!--]--></ul></nav><!----></article><!--]--><!----><!--]--></main><footer class="footer" data-v-85d87614><span data-v-85d87614>© RustFisher MiniTools. All rights reserved.</span><nav class="footer-links" aria-label="Site information" data-v-85d87614><a href="/about/" data-v-85d87614>About</a><a href="/privacy/" data-v-85d87614>Privacy Policy</a><a href="/terms/" data-v-85d87614>Terms of Service</a><a href="/cookies/" data-v-85d87614>Cookie Policy</a><button type="button" class="footer-link-button" data-v-85d87614>Cookie Settings</button></nav></footer><!----></div></div>
   </body>
 </html>

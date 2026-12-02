@@ -42,9 +42,19 @@
 
     <script>
       (() => {
-        let theme = 'dark';
-        try { theme = localStorage.getItem('webtools-theme') === 'light' ? 'light' : 'dark'; } catch {}
+        const key = 'webtools-theme';
+        let preference = 'system';
+        try {
+          const stored = localStorage.getItem(key);
+          if (stored === 'light' || stored === 'dark' || stored === 'system') preference = stored;
+        } catch {}
+        let systemTheme = 'dark';
+        try {
+          if (typeof window.matchMedia === 'function' && window.matchMedia('(prefers-color-scheme: light)').matches) systemTheme = 'light';
+        } catch {}
+        const theme = preference === 'system' ? systemTheme : preference;
         document.documentElement.dataset.theme = theme;
+        document.documentElement.dataset.themePreference = preference;
         document.documentElement.style.colorScheme = theme;
       })();
     </script>
@@ -53,21 +63,21 @@
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
     <meta name="theme-color" content="#1767ff" />
     <title>Markdown 转 Excel 在线工具：MD 表格转 XLSX | 极简工具 · MiniTools</title>
-    <script type="module" crossorigin src="../../assets/_plugin-vue_export-helper-DA9JVriy.js"></script>
-    <script type="module" crossorigin src="../../assets/consent-DBrGxx7W.js"></script>
-    <script type="module" crossorigin src="../../assets/main-BSUm1ObZ.js"></script>
-    <script type="module" crossorigin src="../../assets/pageBootstrap-B2uguzlK.js"></script>
+    <script type="module" crossorigin src="../../assets/_plugin-vue_export-helper-CXPQ_m1K.js"></script>
+    <script type="module" crossorigin src="../../assets/consent-DvUpgVif.js"></script>
+    <script type="module" crossorigin src="../../assets/main-nMVibyh5.js"></script>
+    <script type="module" crossorigin src="../../assets/pageBootstrap-Bw8OTghq.js"></script>
     <script type="module" crossorigin src="../../assets/rolldown-runtime-C0FnF6B9.js"></script>
-    <script type="module" crossorigin src="../../assets/AdSenseBanner-B-hMm9mt.js"></script>
+    <script type="module" crossorigin src="../../assets/AdSenseBanner-Blr1lAPW.js"></script>
     <script type="module" crossorigin src="../../assets/zip-D0vq7dKe.js"></script>
-    <script type="module" crossorigin src="../../assets/MdToExcelView-5M1TkVPc.js"></script>
-    <script type="module" crossorigin src="../../assets/main-BqKnuLWF.js"></script>
-    <link rel="stylesheet" crossorigin href="../../assets/main-CtYdZ2Fe.css">
+    <script type="module" crossorigin src="../../assets/MdToExcelView-DGUMxUIj.js"></script>
+    <script type="module" crossorigin src="../../assets/main-DLezDaU_.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/main-X4KfmIpx.css">
     <link rel="stylesheet" crossorigin href="../../assets/AdSenseBanner-pTLKSxn-.css">
     <link rel="stylesheet" crossorigin href="../../assets/MdToExcelView-bqFIy95M.css">
   </head>
   <body>
-    <div id="app"><div class="page-shell" data-v-85d87614><header class="header" data-v-85d87614><a class="logo" href="../" data-v-85d87614><div class="logo-mark" data-v-85d87614></div><span data-v-85d87614>极简工具 · MiniTools</span></a><div class="actions" data-v-85d87614><button class="command-trigger" type="button" title="Search tools / 搜索工具 (Ctrl+K)" aria-label="Search tools / 搜索工具" data-v-85d87614><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><kbd>Ctrl K</kbd></button><div class="share" data-v-85d87614 data-v-145d8ee8><button type="button" class="share-trigger" aria-label="分享" aria-haspopup="menu" aria-expanded="false" data-v-145d8ee8><span aria-hidden="true" data-v-145d8ee8>↗</span><span class="share-label" data-v-145d8ee8>分享</span></button><!----></div><button class="theme-switcher" type="button" title="切换到亮色模式" aria-label="切换到亮色模式" data-v-85d87614 data-v-8a827b0d><svg viewBox="0 0 24 24" aria-hidden="true" data-v-8a827b0d><circle cx="12" cy="12" r="4" data-v-8a827b0d></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" data-v-8a827b0d></path></svg></button><label class="language-switcher" data-v-85d87614 data-v-1568d5fa><span data-v-1568d5fa>语言</span><select value="zh-CN" aria-label="语言" data-v-1568d5fa><option value="en" lang="en" data-v-1568d5fa>English</option><option value="zh-CN" lang="zh-CN" data-v-1568d5fa>简体中文</option></select></label></div></header><main class="main" data-v-85d87614><!--[--><div class="md-excel-view" data-v-7228be13><section class="tool-hero" data-v-7228be13><div class="title-wrap" data-v-7228be13><div class="title-icon" aria-hidden="true" data-v-7228be13>MD</div><div data-v-7228be13><p class="eyebrow" data-v-7228be13>MARKDOWN TO EXCEL</p><h1 data-v-7228be13>Markdown 转 Excel</h1><p class="subtitle" data-v-7228be13>粘贴或上传 Markdown 表格，浏览器本地生成 Excel 文件。</p></div></div></section><section class="workspace" data-v-7228be13><div class="tool-card input-card" data-v-7228be13><div class="section-head" data-v-7228be13><h2 data-v-7228be13>Markdown 输入</h2><div class="head-actions" data-v-7228be13><button type="button" class="ghost" data-v-7228be13>示例</button><button type="button" class="ghost" data-v-7228be13>清空</button></div></div><label class="drop-zone" data-v-7228be13><input type="file" accept=".md,.markdown,.txt,text/markdown,text/plain" data-v-7228be13><strong data-v-7228be13>拖拽 Markdown 文件到这里，或点击选择文件</strong><span data-v-7228be13>支持 .md、.markdown、.txt，数据不会上传服务器。</span></label><textarea placeholder="在这里粘贴 Markdown 表格内容..." spellcheck="false" data-v-7228be13>## 销售数据
+    <div id="app"><div class="page-shell" data-v-85d87614><header class="header" data-v-85d87614><a class="logo" href="../" data-v-85d87614><div class="logo-mark" data-v-85d87614></div><span data-v-85d87614>极简工具 · MiniTools</span></a><div class="actions" data-v-85d87614><button class="command-trigger" type="button" title="Search tools / 搜索工具 (Ctrl+K)" aria-label="Search tools / 搜索工具" data-v-85d87614><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><kbd>Ctrl K</kbd></button><div class="share" data-v-85d87614 data-v-145d8ee8><button type="button" class="share-trigger" aria-label="分享" aria-haspopup="menu" aria-expanded="false" data-v-145d8ee8><span aria-hidden="true" data-v-145d8ee8>↗</span><span class="share-label" data-v-145d8ee8>分享</span></button><!----></div><label class="theme-switcher" data-v-85d87614 data-v-8a827b0d><span data-v-8a827b0d>主题</span><select value="system" aria-label="主题" data-v-8a827b0d><option value="system" data-v-8a827b0d>跟随系统</option><option value="light" data-v-8a827b0d>亮色</option><option value="dark" data-v-8a827b0d>暗色</option></select></label><label class="language-switcher" data-v-85d87614 data-v-1568d5fa><span data-v-1568d5fa>语言</span><select value="zh-CN" aria-label="语言" data-v-1568d5fa><option value="en" lang="en" data-v-1568d5fa>English</option><option value="zh-CN" lang="zh-CN" data-v-1568d5fa>简体中文</option></select></label></div></header><!----><main class="main" data-v-85d87614><!--[--><div class="md-excel-view" data-v-7228be13><section class="tool-hero" data-v-7228be13><div class="title-wrap" data-v-7228be13><div class="title-icon" aria-hidden="true" data-v-7228be13>MD</div><div data-v-7228be13><p class="eyebrow" data-v-7228be13>MARKDOWN TO EXCEL</p><h1 data-v-7228be13>Markdown 转 Excel</h1><p class="subtitle" data-v-7228be13>粘贴或上传 Markdown 表格，浏览器本地生成 Excel 文件。</p></div></div></section><section class="workspace" data-v-7228be13><div class="tool-card input-card" data-v-7228be13><div class="section-head" data-v-7228be13><h2 data-v-7228be13>Markdown 输入</h2><div class="head-actions" data-v-7228be13><button type="button" class="ghost" data-v-7228be13>示例</button><button type="button" class="ghost" data-v-7228be13>清空</button></div></div><label class="drop-zone" data-v-7228be13><input type="file" accept=".md,.markdown,.txt,text/markdown,text/plain" data-v-7228be13><strong data-v-7228be13>拖拽 Markdown 文件到这里，或点击选择文件</strong><span data-v-7228be13>支持 .md、.markdown、.txt，数据不会上传服务器。</span></label><textarea placeholder="在这里粘贴 Markdown 表格内容..." spellcheck="false" data-v-7228be13>## 销售数据
 
 | 产品 | 价格 | 库存 |
 |---|---:|:---:|

@@ -1,1 +1,0 @@
-import{t as e}from"./main-BSUm1ObZ.js";import{I as t,O as n,b as r,m as i}from"./_plugin-vue_export-helper-DA9JVriy.js";import{t as a}from"./pageBootstrap-B2uguzlK.js";import{t as o}from"./LuckyNumberView-CWiCKMLp.js";a({__name:`LuckyNumberPage`,setup(a){return(a,s)=>(n(),i(e,null,{default:t(()=>[r(o)]),_:1}))}});

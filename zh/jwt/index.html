@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <script type="text/javascript">(function(){
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+    if (!window.__webtoolsConsentDefault) {
+      window.gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied',
+        functionality_storage: 'granted',
+        security_storage: 'granted',
+        wait_for_update: 500
+      });
+      window.__webtoolsConsentDefault = true;
+    }
+  })();</script>
+
+    <meta name="description" content="在线解码 JWT，查看 Header、Payload、Claims 和过期时间，支持 HS、RS、PS、ES 签名验证，Token 和密钥不上传，浏览器本地处理。">
+    <link rel="canonical" href="https://webtools.rustfisher.com/zh/jwt/">
+    <link rel="alternate" hreflang="en" href="https://webtools.rustfisher.com/jwt/">
+    <link rel="alternate" hreflang="x-default" href="https://webtools.rustfisher.com/jwt/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="MiniTools">
+    <meta property="og:title" content="JWT 解析器：在线解码、查看 Claims 与验证签名 | 极简工具">
+    <meta property="og:description" content="在线解码 JWT，查看 Header、Payload、Claims 和过期时间，支持 HS、RS、PS、ES 签名验证，Token 和密钥不上传，浏览器本地处理。">
+    <meta property="og:url" content="https://webtools.rustfisher.com/zh/jwt/">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="JWT 解析器：在线解码、查看 Claims 与验证签名 | 极简工具">
+    <meta name="twitter:description" content="在线解码 JWT，查看 Header、Payload、Claims 和过期时间，支持 HS、RS、PS、ES 签名验证，Token 和密钥不上传，浏览器本地处理。">
+    <link rel="alternate" hreflang="zh-CN" href="https://webtools.rustfisher.com/zh/jwt/">
+    <meta name="keywords" content="jwt decoder, decode jwt, jwt parser, verify jwt, jwt payload, json web token, jwt claims, JWT 解析, JWT 解码, JWT 验签">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@context":"https://schema.org","@type":"WebApplication","name":"JWT 解析器：在线解码、查看 Claims 与验证签名 | 极简工具","description":"在线解码 JWT，查看 Header、Payload、Claims 和过期时间，支持 HS、RS、PS、ES 签名验证，Token 和密钥不上传，浏览器本地处理。","url":"https://webtools.rustfisher.com/zh/jwt/","applicationCategory":"DeveloperApplication","operatingSystem":"Any","browserRequirements":"Requires a modern browser with JavaScript enabled.","inLanguage":["zh-CN"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"JWT 解码等于验证吗？","acceptedAnswer":{"@type":"Answer","text":"不等于。解码只是读取内容，验证签名才能确认 Token 未被篡改。"}},{"@type":"Question","name":"Token 会上传吗？","acceptedAnswer":{"@type":"Answer","text":"不会。解码和签名验证都在浏览器本地完成，但请仍然避免在公共设备上处理敏感 Token。"}},{"@type":"Question","name":"为什么签名验证失败？","acceptedAnswer":{"@type":"Answer","text":"常见原因是算法不匹配、密钥错误、Token 被修改或使用了不同的密钥类型。"}}]}]}</script>
+
+    <script>
+      (() => {
+        let theme = 'dark';
+        try { theme = localStorage.getItem('webtools-theme') === 'light' ? 'light' : 'dark'; } catch {}
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#1767ff" />
+    <title>JWT 解析器：在线解码、查看 Claims 与验证签名 | 极简工具</title>
+    <script type="module" crossorigin src="../../assets/_plugin-vue_export-helper-DRllb2gc.js"></script>
+    <script type="module" crossorigin src="../../assets/consent-uc1ij5Y-.js"></script>
+    <script type="module" crossorigin src="../../assets/main-BnnfDcR_.js"></script>
+    <script type="module" crossorigin src="../../assets/pageBootstrap-YYDxBROF.js"></script>
+    <script type="module" crossorigin src="../../assets/rolldown-runtime-B0Z9INg1.js"></script>
+    <script type="module" crossorigin src="../../assets/AdSenseBanner-DHqtzRD-.js"></script>
+    <script type="module" crossorigin src="../../assets/ToolGuide-CWbN34Vf.js"></script>
+    <script type="module" crossorigin src="../../assets/clipboard-Bgdo7uWH.js"></script>
+    <script type="module" crossorigin src="../../assets/JwtView-DTZPr-nV.js"></script>
+    <script type="module" crossorigin src="../../assets/main-CipT-qEH.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/main-BuT2ZIzK.css">
+    <link rel="stylesheet" crossorigin href="../../assets/AdSenseBanner-pTLKSxn-.css">
+    <link rel="stylesheet" crossorigin href="../../assets/ToolGuide-4_hGWCzH.css">
+    <link rel="stylesheet" crossorigin href="../../assets/JwtView-DKdfzjUr.css">
+  </head>
+  <body>
+    <div id="app"><div class="page-shell" data-v-85d87614><header class="header" data-v-85d87614><a class="logo" href="../" data-v-85d87614><div class="logo-mark" data-v-85d87614></div><span data-v-85d87614>极简工具 · MiniTools</span></a><div class="actions" data-v-85d87614><button class="command-trigger" type="button" title="Search tools / 搜索工具 (Ctrl+K)" aria-label="Search tools / 搜索工具" data-v-85d87614><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><kbd>Ctrl K</kbd></button><button class="theme-switcher" type="button" title="切换到亮色模式" aria-label="切换到亮色模式" data-v-85d87614 data-v-8a827b0d><svg viewBox="0 0 24 24" aria-hidden="true" data-v-8a827b0d><circle cx="12" cy="12" r="4" data-v-8a827b0d></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" data-v-8a827b0d></path></svg></button><label class="language-switcher" data-v-85d87614 data-v-1568d5fa><span data-v-1568d5fa>语言</span><select value="zh-CN" aria-label="语言" data-v-1568d5fa><option value="en" lang="en" data-v-1568d5fa>English</option><option value="zh-CN" lang="zh-CN" data-v-1568d5fa>简体中文</option></select></label></div></header><main class="main" data-v-85d87614><!--[--><div class="jwt-view" data-v-c6695e30><section class="tool-hero" data-v-c6695e30><div class="title-wrap" data-v-c6695e30><div class="title-icon" aria-hidden="true" data-v-c6695e30>JWT</div><div data-v-c6695e30><p class="eyebrow" data-v-c6695e30>JWT INSPECTOR</p><h1 data-v-c6695e30>JWT 解析器</h1><p class="subtitle" data-v-c6695e30>在浏览器本地解码 JWT，查看 Header、Payload、Claims 并验证签名。</p></div></div></section><section class="jwt-card" data-v-c6695e30><div class="input-head" data-v-c6695e30><div data-v-c6695e30><h2 data-v-c6695e30>JWT Token</h2><p class="hint" data-v-c6695e30>支持粘贴完整 JWT，自动忽略 Bearer 前缀和空白。</p></div><span class="token-length" data-v-c6695e30>0 / 65536</span></div><textarea class="token-input" maxlength="65536" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="粘贴 JWT，例如 eyJhbGciOi..." aria-label="JWT Token" data-v-c6695e30></textarea><div class="input-actions" data-v-c6695e30><button type="button" class="primary" data-v-c6695e30>解析</button><button type="button" data-v-c6695e30>加载有效示例</button><button type="button" data-v-c6695e30>加载过期示例</button><button type="button" class="ghost" data-v-c6695e30>清空</button></div><p class="security-note" data-v-c6695e30>安全提示：JWT 只经过 Base64URL 编码，并不是加密。不要粘贴生产环境密钥。</p><!----></section><section class="empty-state" data-v-c6695e30><div class="empty-icon" aria-hidden="true" data-v-c6695e30>JWT</div><h2 data-v-c6695e30>粘贴 JWT 开始解析</h2><p data-v-c6695e30>可以查看 Header、Payload、Claims 和过期状态，也可以验证 HS、RS、PS、ES 签名。</p></section><section class="feature-strip" data-v-c6695e30><div data-v-c6695e30><b data-v-c6695e30>本地解析</b><span data-v-c6695e30>Token 不会上传到服务器，所有解码都在浏览器中完成。</span></div><div data-v-c6695e30><b data-v-c6695e30>Claims 检查</b><span data-v-c6695e30>直观查看过期时间、生效时间、签发时间和自定义字段。</span></div><div data-v-c6695e30><b data-v-c6695e30>签名验证</b><span data-v-c6695e30>支持 HMAC、RSA、RSA-PSS 和 ECDSA 签名验证。</span></div></section><section class="content-sections" data-v-c6695e30><article class="info-card" data-v-c6695e30><h2 data-v-c6695e30>如何解析 JWT</h2><ol data-v-c6695e30><li data-v-c6695e30>粘贴完整 JWT，或点击“加载有效示例”。</li><li data-v-c6695e30>查看 Header、Payload 和 Claims 时间状态。</li><li data-v-c6695e30>如需验证签名，选择密钥格式并输入密钥或公钥。</li></ol></article><article class="info-card" data-v-c6695e30><h2 data-v-c6695e30>常见问题</h2><details open data-v-c6695e30><summary data-v-c6695e30>JWT 是加密的吗？</summary><p data-v-c6695e30>不是。JWT 的 Header 和 Payload 只是 Base64URL 编码，任何人都能读取。不要在其中存放密码、密钥等敏感信息。</p></details><details data-v-c6695e30><summary data-v-c6695e30>Token 会上传吗？</summary><p data-v-c6695e30>不会。解析和签名验证都在浏览器本地完成，Token 和密钥不会发送到服务器。</p></details><details data-v-c6695e30><summary data-v-c6695e30>为什么签名有效但 Token 仍不可用？</summary><p data-v-c6695e30>签名有效只说明内容未被修改，还需要校验 iss、aud、exp、nbf 等 Claims，并且必须在服务端重新验证。</p></details><details data-v-c6695e30><summary data-v-c6695e30>支持哪些签名算法？</summary><p data-v-c6695e30>支持 HS256/384/512、RS256/384/512、PS256/384/512、ES256/384/512。不支持 JWE 和从远程 JWKS 自动拉取公钥。</p></details></article></section><!----><article class="tool-guide" lang="zh-CN" aria-label="JWT 解码与签名验证" data-v-c6695e30 data-v-5d38c749><h2 data-v-5d38c749>JWT 解码与签名验证</h2><p data-v-5d38c749>在本地解码 JWT 的 Header 和 Payload，并可验证 HMAC 或公钥签名。Token 不会上传。</p><!--[--><section data-v-5d38c749><h3 data-v-5d38c749>解码 Token</h3><!--[--><!--]--><ol data-v-5d38c749><!--[--><li data-v-5d38c749>粘贴 JWT，页面会分离 Header、Payload 和 Signature。</li><li data-v-5d38c749>查看声明、过期时间和算法信息。</li><li data-v-5d38c749>复制解码后的 JSON 或字段。</li><!--]--></ol><!----></section><section data-v-5d38c749><h3 data-v-5d38c749>验证签名</h3><!--[--><!--]--><ol data-v-5d38c749><!--[--><li data-v-5d38c749>选择与 Token 匹配的算法和密钥/公钥。</li><li data-v-5d38c749>执行验证并查看结果。</li><li data-v-5d38c749>不要把生产环境密钥粘贴到不受信任的页面；本工具在本地处理，但仍应谨慎。</li><!--]--></ol><!----></section><!--]--><section data-v-5d38c749><h3 data-v-5d38c749>常见问题</h3><!--[--><div class="guide-answer" data-v-5d38c749><h4 data-v-5d38c749>JWT 解码等于验证吗？</h4><p data-v-5d38c749>不等于。解码只是读取内容，验证签名才能确认 Token 未被篡改。</p></div><div class="guide-answer" data-v-5d38c749><h4 data-v-5d38c749>Token 会上传吗？</h4><p data-v-5d38c749>不会。解码和签名验证都在浏览器本地完成，但请仍然避免在公共设备上处理敏感 Token。</p></div><div class="guide-answer" data-v-5d38c749><h4 data-v-5d38c749>为什么签名验证失败？</h4><p data-v-5d38c749>常见原因是算法不匹配、密钥错误、Token 被修改或使用了不同的密钥类型。</p></div><!--]--></section><nav aria-label="相关工具" data-v-5d38c749><h3 data-v-5d38c749>相关工具</h3><ul data-v-5d38c749><!--[--><li data-v-5d38c749><a href="/zh/base64/" data-v-5d38c749>Base64 编码解码</a></li><li data-v-5d38c749><a href="/zh/aes/" data-v-5d38c749>AES 加密解密</a></li><li data-v-5d38c749><a href="/zh/hash/" data-v-5d38c749>哈希与校验和</a></li><!--]--></ul></nav><!----></article></div><!--]--></main><footer class="footer" data-v-85d87614><span data-v-85d87614>© RustFisher 极简工具 · MiniTools. 保留所有权利。</span><nav class="footer-links" aria-label="站点信息" data-v-85d87614><a href="/zh/about/" data-v-85d87614>关于</a><a href="/zh/privacy/" data-v-85d87614>隐私政策</a><a href="/zh/terms/" data-v-85d87614>服务条款</a><a href="/zh/cookies/" data-v-85d87614>Cookie 政策</a><button type="button" class="footer-link-button" data-v-85d87614>Cookie 设置</button></nav></footer><!----></div></div>
+  </body>
+</html>

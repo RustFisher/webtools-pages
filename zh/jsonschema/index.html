@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <script type="text/javascript">(function(){
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+    if (!window.__webtoolsConsentDefault) {
+      window.gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied',
+        functionality_storage: 'granted',
+        security_storage: 'granted',
+        wait_for_update: 500
+      });
+      window.__webtoolsConsentDefault = true;
+    }
+  })();</script>
+
+    <meta name="description" content="在浏览器本地用 JSON Schema 校验 JSON 数据，按实例路径查看类型、必填、格式和约束错误，支持 Draft 2020-12，数据不上传。">
+    <link rel="canonical" href="https://webtools.rustfisher.com/zh/jsonschema/">
+    <link rel="alternate" hreflang="en" href="https://webtools.rustfisher.com/jsonschema/">
+    <link rel="alternate" hreflang="x-default" href="https://webtools.rustfisher.com/jsonschema/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="MiniTools">
+    <meta property="og:title" content="JSON Schema 在线校验工具：Draft 2020-12 | 极简工具">
+    <meta property="og:description" content="在浏览器本地用 JSON Schema 校验 JSON 数据，按实例路径查看类型、必填、格式和约束错误，支持 Draft 2020-12，数据不上传。">
+    <meta property="og:url" content="https://webtools.rustfisher.com/zh/jsonschema/">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="JSON Schema 在线校验工具：Draft 2020-12 | 极简工具">
+    <meta name="twitter:description" content="在浏览器本地用 JSON Schema 校验 JSON 数据，按实例路径查看类型、必填、格式和约束错误，支持 Draft 2020-12，数据不上传。">
+    <link rel="alternate" hreflang="zh-CN" href="https://webtools.rustfisher.com/zh/jsonschema/">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"JSON Schema 在线校验工具：Draft 2020-12 | 极简工具","description":"在浏览器本地用 JSON Schema 校验 JSON 数据，按实例路径查看类型、必填、格式和约束错误，支持 Draft 2020-12，数据不上传。","url":"https://webtools.rustfisher.com/zh/jsonschema/","applicationCategory":"DeveloperApplication","operatingSystem":"Any","browserRequirements":"Requires a modern browser with JavaScript enabled.","inLanguage":["zh-CN"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+
+    <script>
+      (() => {
+        let theme = 'dark';
+        try { theme = localStorage.getItem('webtools-theme') === 'light' ? 'light' : 'dark'; } catch {}
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#1767ff" />
+    <title>JSON Schema 在线校验工具：Draft 2020-12 | 极简工具</title>
+    <script type="module" crossorigin src="../../assets/_plugin-vue_export-helper-DRllb2gc.js"></script>
+    <script type="module" crossorigin src="../../assets/consent-uc1ij5Y-.js"></script>
+    <script type="module" crossorigin src="../../assets/main-BnnfDcR_.js"></script>
+    <script type="module" crossorigin src="../../assets/rolldown-runtime-B0Z9INg1.js"></script>
+    <script type="module" crossorigin src="../../assets/AdSenseBanner-DHqtzRD-.js"></script>
+    <script type="module" crossorigin src="../../assets/pageBootstrap-YYDxBROF.js"></script>
+    <script type="module" crossorigin src="../../assets/ToolGuide-CWbN34Vf.js"></script>
+    <script type="module" crossorigin src="../../assets/jsonWorkbench-D0Sa9fD0.js"></script>
+    <script type="module" crossorigin src="../../assets/structuredInput-CN0zi_mz.js"></script>
+    <script type="module" crossorigin src="../../assets/clipboard-Bgdo7uWH.js"></script>
+    <script type="module" crossorigin src="../../assets/main-rB4Ki6Gz.js"></script>
+    <link rel="stylesheet" crossorigin href="../../assets/main-BuT2ZIzK.css">
+    <link rel="stylesheet" crossorigin href="../../assets/AdSenseBanner-pTLKSxn-.css">
+    <link rel="stylesheet" crossorigin href="../../assets/ToolGuide-4_hGWCzH.css">
+    <link rel="stylesheet" crossorigin href="../../assets/structuredInput-BqNbFEK9.css">
+    <link rel="stylesheet" crossorigin href="../../assets/main-C5FGPbB7.css">
+  </head>
+  <body>
+    <div id="app"><div class="page-shell" data-v-85d87614><header class="header" data-v-85d87614><a class="logo" href="../" data-v-85d87614><div class="logo-mark" data-v-85d87614></div><span data-v-85d87614>极简工具 · MiniTools</span></a><div class="actions" data-v-85d87614><button class="command-trigger" type="button" title="Search tools / 搜索工具 (Ctrl+K)" aria-label="Search tools / 搜索工具" data-v-85d87614><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg><kbd>Ctrl K</kbd></button><button class="theme-switcher" type="button" title="切换到亮色模式" aria-label="切换到亮色模式" data-v-85d87614 data-v-8a827b0d><svg viewBox="0 0 24 24" aria-hidden="true" data-v-8a827b0d><circle cx="12" cy="12" r="4" data-v-8a827b0d></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" data-v-8a827b0d></path></svg></button><label class="language-switcher" data-v-85d87614 data-v-1568d5fa><span data-v-1568d5fa>语言</span><select value="zh-CN" aria-label="语言" data-v-1568d5fa><option value="en" lang="en" data-v-1568d5fa>English</option><option value="zh-CN" lang="zh-CN" data-v-1568d5fa>简体中文</option></select></label></div></header><main class="main" data-v-85d87614><!--[--><!--[--><section class="tool-hero" data-v-1747672a><div class="title-wrap" data-v-1747672a><div class="title-icon" data-v-1747672a>✓</div><div data-v-1747672a><p class="eyebrow" data-v-1747672a>JSON SCHEMA</p><h1 data-v-1747672a>JSON Schema 校验工具</h1><p class="subtitle" data-v-1747672a>用 JSON Schema 校验 JSON 数据，错误按实例路径定位，校验在浏览器本地完成。</p></div></div></section><section class="tool-card" data-v-1747672a><div class="toolbar" data-v-1747672a><div class="toolbar-left" data-v-1747672a><button class="primary" type="button" data-v-1747672a>校验</button><button type="button" data-v-1747672a>示例</button><button type="button" disabled data-v-1747672a>复制错误</button><a class="link-button" href="../json/" aria-disabled="false" data-v-1747672a>在 JSON 格式化中打开</a><button class="ghost-danger" type="button" data-v-1747672a>清空</button></div><div class="toolbar-right" data-v-1747672a><span class="status-inline" data-v-1747672a>支持 JSON Schema Draft 2020-12 与常用 Draft-07 关键字</span></div></div><div class="ready status" role="status" aria-live="polite" data-v-1747672a><span class="status-dot" data-v-1747672a></span> 等待校验。</div><div class="schema-grid" data-v-1747672a><div class="panel" data-v-1747672a><div class="panel-head" data-v-1747672a><div class="panel-head-left" data-v-1747672a><span data-v-1747672a>JSON Schema</span><small data-v-1747672a>31 行 · 513 字符</small><span class="transform-chip" data-v-1747672a>检测为 JSON</span></div><div class="panel-head-right" data-v-1747672a><select class="format-select" aria-label="输入格式" data-v-1747672a><option value="auto" data-v-1747672a selected>自动检测</option><option value="json" data-v-1747672a>JSON</option><option value="yaml" data-v-1747672a>YAML</option></select><button class="mini-btn" type="button" data-v-1747672a>导入文件</button><input class="file-input" type="file" accept=".json,.yaml,.yml,.txt,text/plain,application/json" data-v-1747672a></div></div><div class="editor-body" data-v-1747672a><div class="json-editor" style="--gutter-width:54px;--editor-line-height:24px;--editor-padding-y:18px;" data-v-1747672a data-v-903708b4><div class="gutter" aria-hidden="true" data-v-903708b4><div class="gutter-inner" style="transform:translateY(-0px);" data-v-903708b4><div style="height:0px;" data-v-903708b4></div><!--[--><span class="line-number" data-v-903708b4>1</span><span class="line-number" data-v-903708b4>2</span><span class="line-number" data-v-903708b4>3</span><span class="line-number" data-v-903708b4>4</span><span class="line-number" data-v-903708b4>5</span><span class="line-number" data-v-903708b4>6</span><span class="line-number" data-v-903708b4>7</span><!--]--><div style="height:576px;" data-v-903708b4></div></div></div><div class="editor-area" data-v-903708b4><!----><textarea placeholder="在这里粘贴 JSON Schema..." aria-label="JSON Schema 输入" aria-invalid="false" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" wrap="off" data-v-903708b4>{
+  &quot;$schema&quot;: &quot;https://json-schema.org/draft/2020-12/schema&quot;,
+  &quot;type&quot;: &quot;object&quot;,
+  &quot;required&quot;: [
+    &quot;id&quot;,
+    &quot;name&quot;,
+    &quot;email&quot;
+  ],
+  &quot;properties&quot;: {
+    &quot;id&quot;: {
+      &quot;type&quot;: &quot;integer&quot;,
+      &quot;minimum&quot;: 1
+    },
+    &quot;name&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;minLength&quot;: 2
+    },
+    &quot;email&quot;: {
+      &quot;type&quot;: &quot;string&quot;,
+      &quot;format&quot;: &quot;email&quot;
+    },
+    &quot;tags&quot;: {
+      &quot;type&quot;: &quot;array&quot;,
+      &quot;items&quot;: {
+        &quot;type&quot;: &quot;string&quot;
+      },
+      &quot;uniqueItems&quot;: true
+    }
+  },
+  &quot;additionalProperties&quot;: false
+}</textarea></div><!----></div></div><!----></div><div class="panel" data-v-1747672a><div class="panel-head" data-v-1747672a><div class="panel-head-left" data-v-1747672a><span data-v-1747672a>JSON 数据</span><small data-v-1747672a>9 行 · 107 字符</small><span class="transform-chip" data-v-1747672a>检测为 JSON</span></div><div class="panel-head-right" data-v-1747672a><select class="format-select" aria-label="输入格式" data-v-1747672a><option value="auto" data-v-1747672a selected>自动检测</option><option value="json" data-v-1747672a>JSON</option><option value="yaml" data-v-1747672a>YAML</option><option value="xml" data-v-1747672a>XML</option><option value="csv" data-v-1747672a>CSV</option><option value="tsv" data-v-1747672a>TSV</option><option value="jsonl" data-v-1747672a>JSONL</option></select><button class="mini-btn" type="button" data-v-1747672a>导入文件</button><input class="file-input" type="file" accept=".json,.yaml,.yml,.xml,.csv,.tsv,.jsonl,.ndjson,.txt,text/plain,application/json,application/xml,application/x-ndjson" data-v-1747672a></div></div><div class="editor-body" data-v-1747672a><div class="json-editor" style="--gutter-width:54px;--editor-line-height:24px;--editor-padding-y:18px;" data-v-1747672a data-v-903708b4><div class="gutter" aria-hidden="true" data-v-903708b4><div class="gutter-inner" style="transform:translateY(-0px);" data-v-903708b4><div style="height:0px;" data-v-903708b4></div><!--[--><span class="line-number" data-v-903708b4>1</span><span class="line-number" data-v-903708b4>2</span><span class="line-number" data-v-903708b4>3</span><span class="line-number" data-v-903708b4>4</span><span class="line-number" data-v-903708b4>5</span><span class="line-number" data-v-903708b4>6</span><span class="line-number" data-v-903708b4>7</span><!--]--><div style="height:48px;" data-v-903708b4></div></div></div><div class="editor-area" data-v-903708b4><!----><textarea placeholder="在这里粘贴待校验的 JSON 数据..." aria-label="JSON 数据输入" aria-invalid="false" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" wrap="off" data-v-903708b4>{
+  &quot;id&quot;: 1,
+  &quot;name&quot;: &quot;Alice&quot;,
+  &quot;email&quot;: &quot;alice@example.com&quot;,
+  &quot;tags&quot;: [
+    &quot;admin&quot;,
+    &quot;editor&quot;
+  ]
+}</textarea></div><!----></div></div><!----></div></div><section class="result-panel" data-v-1747672a><div class="result-head" data-v-1747672a><div class="result-head-left" data-v-1747672a><h2 data-v-1747672a>校验结果</h2><!----><!----></div><span class="status-inline" data-v-1747672a>校验在浏览器本地完成</span></div><div class="result-empty" data-v-1747672a>输入 Schema 和数据后自动校验。</div></section></section><!----><!----><!--]--><!--]--></main><footer class="footer" data-v-85d87614><span data-v-85d87614>© RustFisher 极简工具 · MiniTools. 保留所有权利。</span><nav class="footer-links" aria-label="站点信息" data-v-85d87614><a href="/zh/about/" data-v-85d87614>关于</a><a href="/zh/privacy/" data-v-85d87614>隐私政策</a><a href="/zh/terms/" data-v-85d87614>服务条款</a><a href="/zh/cookies/" data-v-85d87614>Cookie 政策</a><button type="button" class="footer-link-button" data-v-85d87614>Cookie 设置</button></nav></footer><!----></div></div>
+  </body>
+</html>

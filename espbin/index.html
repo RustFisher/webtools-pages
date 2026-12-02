@@ -20,16 +20,21 @@
 
     <meta name="description" content="Inspect ESP32 and ESP8266 BIN firmware locally in your browser. View image headers, app metadata, partition tables, checksums, SHA-256 and HEX preview without uploading files.">
     <link rel="canonical" href="https://webtools.rustfisher.com/espbin/">
+    <link rel="alternate" hreflang="en" href="https://webtools.rustfisher.com/espbin/">
+    <link rel="alternate" hreflang="x-default" href="https://webtools.rustfisher.com/espbin/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="MiniTools">
     <meta property="og:title" content="ESP BIN Firmware Inspector Online | MiniTools">
     <meta property="og:description" content="Inspect ESP32 and ESP8266 BIN firmware locally in your browser. View image headers, app metadata, partition tables, checksums, SHA-256 and HEX preview without uploading files.">
     <meta property="og:url" content="https://webtools.rustfisher.com/espbin/">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="zh_CN">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="ESP BIN Firmware Inspector Online | MiniTools">
     <meta name="twitter:description" content="Inspect ESP32 and ESP8266 BIN firmware locally in your browser. View image headers, app metadata, partition tables, checksums, SHA-256 and HEX preview without uploading files.">
+    <link rel="alternate" hreflang="zh-CN" href="https://webtools.rustfisher.com/zh/espbin/">
     <meta name="keywords" content="ESP BIN inspector, ESP32 firmware parser, ESP8266 BIN analyzer, Espressif firmware image, partition table viewer, firmware HEX preview, online firmware inspector">
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@context":"https://schema.org","@type":"WebApplication","name":"ESP BIN Firmware Inspector Online | MiniTools","description":"Inspect ESP32 and ESP8266 BIN firmware locally in your browser. View image headers, app metadata, partition tables, checksums, SHA-256 and HEX preview without uploading files.","url":"https://webtools.rustfisher.com/espbin/","applicationCategory":"DeveloperApplication","operatingSystem":"Any","browserRequirements":"Requires a modern browser with File API support","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Local ESP BIN firmware parsing","ESP32 and ESP8266 image header inspection","Application metadata extraction","Partition table viewer","SHA-256 and checksum display","Paged HEX preview without file upload"]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can this prove a firmware file is safe or authentic?","acceptedAnswer":{"@type":"Answer","text":"No. It displays parseable metadata and checksums. It does not verify trust, signatures, source authenticity or board compatibility."}},{"@type":"Question","name":"Can I edit or repack firmware here?","acceptedAnswer":{"@type":"Answer","text":"No. The inspector is read-only and does not modify or generate BIN files."}},{"@type":"Question","name":"Does this replace the ESP Firmware Flasher?","acceptedAnswer":{"@type":"Answer","text":"No. Use this page to inspect files, then use the ESP Firmware Flasher when you need to connect a board and write firmware."}}]}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@context":"https://schema.org","@type":"WebApplication","name":"ESP BIN Firmware Inspector Online | MiniTools","description":"Inspect ESP32 and ESP8266 BIN firmware locally in your browser. View image headers, app metadata, partition tables, checksums, SHA-256 and HEX preview without uploading files.","url":"https://webtools.rustfisher.com/espbin/","applicationCategory":"DeveloperApplication","operatingSystem":"Any","browserRequirements":"Requires a modern browser with File API support","inLanguage":["en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Local ESP BIN firmware parsing","ESP32 and ESP8266 image header inspection","Application metadata extraction","Partition table viewer","SHA-256 and checksum display","Paged HEX preview without file upload"]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can this prove a firmware file is safe or authentic?","acceptedAnswer":{"@type":"Answer","text":"No. It displays parseable metadata and checksums. It does not verify trust, signatures, source authenticity or board compatibility."}},{"@type":"Question","name":"Can I edit or repack firmware here?","acceptedAnswer":{"@type":"Answer","text":"No. The inspector is read-only and does not modify or generate BIN files."}},{"@type":"Question","name":"Does this replace the ESP Firmware Flasher?","acceptedAnswer":{"@type":"Answer","text":"No. Use this page to inspect files, then use the ESP Firmware Flasher when you need to connect a board and write firmware."}}]}]}</script>
 
     <script>
       (() => {
@@ -44,18 +49,18 @@
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
     <meta name="theme-color" content="#1767ff" />
     <title>ESP BIN Firmware Inspector Online | MiniTools</title>
-    <script type="module" crossorigin src="../assets/espbin-BeeS3SIh.js"></script>
-    <link rel="modulepreload" crossorigin href="../assets/_plugin-vue_export-helper-BDUSMQtQ.js">
-    <link rel="modulepreload" crossorigin href="../assets/consent-Zof_ZHeb.js">
-    <link rel="modulepreload" crossorigin href="../assets/main-DjJPvXgz.js">
-    <link rel="modulepreload" crossorigin href="../assets/pageBootstrap-YpQM5hQq.js">
-    <link rel="modulepreload" crossorigin href="../assets/rolldown-runtime-B0Z9INg1.js">
-    <link rel="modulepreload" crossorigin href="../assets/AdSenseBanner-D5w8p1Kx.js">
-    <link rel="modulepreload" crossorigin href="../assets/serialFormat-BRuZBga3.js">
-    <link rel="modulepreload" crossorigin href="../assets/useEspBinAnalysis-CXjW1XyE.js">
-    <link rel="modulepreload" crossorigin href="../assets/hexTransfer-lWNHh-pC.js">
-    <link rel="modulepreload" crossorigin href="../assets/EspBinInspectorView-Bxg1vJOo.js">
-    <link rel="stylesheet" crossorigin href="../assets/main-4Lf4Ia2T.css">
+    <script type="module" crossorigin src="../assets/_plugin-vue_export-helper-DRllb2gc.js"></script>
+    <script type="module" crossorigin src="../assets/consent-uc1ij5Y-.js"></script>
+    <script type="module" crossorigin src="../assets/main-BnnfDcR_.js"></script>
+    <script type="module" crossorigin src="../assets/pageBootstrap-YYDxBROF.js"></script>
+    <script type="module" crossorigin src="../assets/rolldown-runtime-B0Z9INg1.js"></script>
+    <script type="module" crossorigin src="../assets/AdSenseBanner-DHqtzRD-.js"></script>
+    <script type="module" crossorigin src="../assets/serialFormat-BRuZBga3.js"></script>
+    <script type="module" crossorigin src="../assets/useEspBinAnalysis-CFjONjhy.js"></script>
+    <script type="module" crossorigin src="../assets/hexTransfer-lWNHh-pC.js"></script>
+    <script type="module" crossorigin src="../assets/EspBinInspectorView-DfL2qXFX.js"></script>
+    <script type="module" crossorigin src="../assets/main-DpwBTpre.js"></script>
+    <link rel="stylesheet" crossorigin href="../assets/main-BuT2ZIzK.css">
     <link rel="stylesheet" crossorigin href="../assets/AdSenseBanner-pTLKSxn-.css">
     <link rel="stylesheet" crossorigin href="../assets/useEspBinAnalysis-1fBDS11_.css">
     <link rel="stylesheet" crossorigin href="../assets/EspBinInspectorView-Dz_pNJi-.css">

@@ -1,1 +1,0 @@
-import{t as e}from"./main-DjJPvXgz.js";import{E as t,P as n,f as r,v as i}from"./_plugin-vue_export-helper-BDUSMQtQ.js";import{t as a}from"./pageBootstrap-YpQM5hQq.js";import{t as o}from"./LegalView-D5vH18jI.js";a({__name:`PrivacyPage`,setup(a){return(a,s)=>(t(),r(e,null,{default:n(()=>[i(o,{page:`privacy`})]),_:1}))}});

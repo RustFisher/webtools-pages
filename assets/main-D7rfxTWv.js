@@ -1,0 +1,1 @@
+import{t as e}from"./main-CJfHs23p.js";import{I as t,O as n,b as r,m as i}from"./_plugin-vue_export-helper-CdiOrKNu.js";import{t as a}from"./pageBootstrap-Cc1xncvd.js";import{t as o}from"./SuixinzeView-DwdiR9h4.js";a({__name:`SuixinzePage`,setup(a){return(a,s)=>(n(),i(e,null,{default:t(()=>[r(o)]),_:1}))}});

@@ -42,6 +42,7 @@
 - [ESP Firmware Flasher Online: ESP32, S3, C3, C6 | MiniTools](https://webtools.rustfisher.com/espflash/): Browser-based ESP firmware flasher powered by Web Serial API and esptool. Flash ESP32, ESP32-S3, ESP32-C3, ESP8266 and other Espressif microcontrollers directly from your web browser.
 - [Binary HEX Viewer Online | MiniTools](https://webtools.rustfisher.com/hexviewer/): View binary files locally, jump to offsets, search HEX and UTF-8, copy bytes and inspect numeric values.
 - [Serial Log & CSV Plotter: Auto-detect X Axis and Curves | MiniTools](https://webtools.rustfisher.com/logplot/): Paste serial logs, CSV/TSV or JSON, auto-detect the X axis and numeric columns, and plot a live line chart. Export PNG or CSV; data never leaves your device.
+- [ENET Netlist Viewer: Pin-to-Net Table & Export | MiniTools](https://webtools.rustfisher.com/netlist/): Import an EasyEDA Pro .enet netlist, inspect pin-to-net connections, filter by net or component, and export the table as CSV, TSV, XLSX or JSON. Processing stays in your browser.
 - [ESP BIN Firmware Inspector Online | MiniTools](https://webtools.rustfisher.com/espbin/): Inspect ESP32 and ESP8266 BIN firmware locally in your browser. View image headers, app metadata, partition tables, checksums, SHA-256 and HEX preview without uploading files.
 
 ## About

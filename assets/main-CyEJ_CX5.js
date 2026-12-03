@@ -1,0 +1,1 @@
+import{t as e}from"./main-ASh6qzu_.js";import{L as t,h as n,k as r,x as i}from"./_plugin-vue_export-helper-BtCRUJua.js";import{t as a}from"./pageBootstrap-2tS66IDG.js";import{t as o}from"./ColorToolView-DM7Fy9dO.js";a({__name:`ColorPage`,setup(a){return(a,s)=>(r(),n(e,null,{default:t(()=>[i(o)]),_:1}))}});

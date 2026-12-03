@@ -1,0 +1,1 @@
+import{t as e}from"./main-DexjdmaM.js";import{L as t,h as n,k as r,x as i}from"./_plugin-vue_export-helper-Wp2pUA_3.js";import{t as a}from"./pageBootstrap-ClBCjqWG.js";import{t as o}from"./JsonFormatView-1KQ5tbiK.js";a({__name:`JsonPage`,setup(a){return(a,s)=>(r(),n(e,null,{default:t(()=>[i(o)]),_:1}))}});

@@ -44,6 +44,7 @@
 - [Serial Log & CSV Plotter: Auto-detect X Axis and Curves | MiniTools](https://webtools.rustfisher.com/logplot/): Paste serial logs, CSV/TSV or JSON, auto-detect the X axis and numeric columns, and plot a live line chart. Export PNG or CSV; data never leaves your device.
 - [ENET Netlist Viewer: Pin, Net & BOM Tables | MiniTools](https://webtools.rustfisher.com/netlist/): Import an EasyEDA Pro .enet netlist to inspect pin-to-net connections, designator tables and a BOM summary. Filter, search and export as CSV, TSV, XLSX or JSON. Processing stays in your browser.
 - [ESP BIN Firmware Inspector Online | MiniTools](https://webtools.rustfisher.com/espbin/): Inspect ESP32 and ESP8266 BIN firmware locally in your browser. View image headers, app metadata, partition tables, checksums, SHA-256 and HEX preview without uploading files.
+- [ESP NVS Partition Generator: Create nvs.bin Online | MiniTools](https://webtools.rustfisher.com/nvsgen/): Generate an ESP-IDF-compatible NVS partition binary from CSV or a guided form in your browser. Supports the v2 layout, all NVS data types, multi-page blobs, CRC32 and HEX preview without uploading files.
 
 ## About
 

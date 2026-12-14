@@ -1,0 +1,1 @@
+import{t as e}from"./main-BNvva0Pr.js";import{C as t,_ as n,j as r,z as i}from"./_plugin-vue_export-helper-CEScsDGC.js";import{t as a}from"./pageBootstrap-B3iXMWKG.js";import{t as o}from"./LegalView-Dv92ve3g.js";a({__name:`PrivacyPage`,setup(a){return(a,s)=>(r(),n(e,{"show-locale-hint":!1},{default:i(()=>[t(o,{page:`privacy`})]),_:1}))}});

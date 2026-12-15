@@ -1,0 +1,1 @@
+import{t as e}from"./main-BWZAmsdz.js";import{C as t,_ as n,j as r,z as i}from"./_plugin-vue_export-helper-Bdy4ojAh.js";import{t as a}from"./pageBootstrap-C7x60beL.js";import{t as o}from"./Box3DView-Dn5U7ypx.js";a({__name:`Box3DPage`,setup(a){return(a,s)=>(r(),n(e,null,{default:i(()=>[t(o)]),_:1}))}});

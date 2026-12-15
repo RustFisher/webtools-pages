@@ -1,0 +1,1 @@
+import{t as e}from"./main-B5GwkqoI.js";import{C as t,_ as n,j as r,z as i}from"./_plugin-vue_export-helper-Clwjp5aU.js";import{t as a}from"./pageBootstrap-D_qhy4DV.js";import{t as o}from"./LegalView-BU_-8cK8.js";a({__name:`TermsPage`,setup(a){return(a,s)=>(r(),n(e,{"show-locale-hint":!1},{default:i(()=>[t(o,{page:`terms`})]),_:1}))}});

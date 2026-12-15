@@ -1,1 +1,0 @@
-import{t as e}from"./main-BWZAmsdz.js";import{C as t,_ as n,j as r,z as i}from"./_plugin-vue_export-helper-Bdy4ojAh.js";import{t as a}from"./pageBootstrap-C7x60beL.js";import{t as o}from"./LegalView-D7RzKYBg.js";a({__name:`CookiesPage`,setup(a){return(a,s)=>(r(),n(e,{"show-locale-hint":!1},{default:i(()=>[t(o,{page:`cookies`})]),_:1}))}});

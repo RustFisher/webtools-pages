@@ -1,0 +1,1 @@
+import{t as e}from"./main-W6jNueMm.js";import{C as t,_ as n,j as r,z as i}from"./_plugin-vue_export-helper-nXSJmCnP.js";import{t as a}from"./pageBootstrap-BVcL8P_B.js";import{t as o}from"./AwakeView-BDM4OuNq.js";a({__name:`AwakePage`,setup(a){return(a,s)=>(r(),n(e,null,{default:i(()=>[t(o)]),_:1}))}});
